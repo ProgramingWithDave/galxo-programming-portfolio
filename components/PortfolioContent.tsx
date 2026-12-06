@@ -18,14 +18,14 @@ async function PortfolioContent() {
       <AboutSection />
       <SkillsSection />
       <ProjectsSection />
-      <ServicesSection />
+      {/* <ServicesSection /> */}
       {/* <BlogSection />
       <TestimonialsSection />
       <ExperienceSection />
       <EducationSection />
       <CertificationsSection />
       <AchievementsSection /> */}
-      <ContactSection />
+      {/* <ContactSection /> */}
     </>
   );
 }
